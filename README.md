@@ -1,13 +1,18 @@
 # EMSI - Gestion des Etudiants
 
-Travaux pratiques de programmation Java
+Travaux pratiques de programmation Java  
 EMSI - Semestre 1
+
 ## Technologies
 - Java 21
 - IntelliJ IDEA
 - Java Collections
 - Programmation fonctionnelle
 - Java Stream API
+- Programmation générique (Generics)
+- Optional
+- Predicate
+- Wildcards (`extends` et `super`)
 
 ## Travaux pratiques
 
@@ -43,6 +48,18 @@ EMSI - Semestre 1
 - reduce()
 - flatMap()
 
+### TP5 - La généricité en Java
+- Interfaces génériques
+- Classes génériques
+- Stockage générique avec `Stockage<T>`
+- Implémentation avec `ArrayList<T>`
+- Copie indépendante des listes
+- Méthodes génériques
+- Recherche générique avec `Optional<T>`
+- Utilisation de `Predicate<T>`
+- Wildcards `? extends T` et `? super T`
+- Copie d'éléments entre listes de types différents
+
 ## Execution
 
 Ouvrir le projet dans IntelliJ IDEA.
@@ -51,6 +68,7 @@ Executer les classes suivantes :
 - Main.java
 - TP2Main.java
 - TP3Main.java
+- TP5Main.java
 
 ## Auteur
 Ayoub Faradi
