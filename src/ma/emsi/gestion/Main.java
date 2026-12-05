@@ -79,17 +79,14 @@ public class Main {
         System.out.println("Cle 2 : " + dictionnaire.get(2).getNom());
     }
     public static void testerTris(List<Etudiant> etudiants) {
-        List<Etudiant> parId =
-                new ArrayList<>(etudiants);
+        List<Etudiant> parId = new ArrayList<>(etudiants);
         java.util.Collections.sort(parId);
         System.out.println("\nTri par identifiant :");
         for (Etudiant e : parId) {
             System.out.println(e.getNom());
         }
-        List<Etudiant> parNote =
-                new ArrayList<>(etudiants);
-        java.util.Collections.sort(
-                parNote,
+        List<Etudiant> parNote = new ArrayList<>(etudiants);
+        java.util.Collections.sort(parNote,
                 new java.util.Comparator<Etudiant>() {
                     @Override
                     public int compare(Etudiant a, Etudiant b) {

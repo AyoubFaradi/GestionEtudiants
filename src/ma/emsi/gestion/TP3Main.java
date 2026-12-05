@@ -1,4 +1,3 @@
-
 package ma.emsi.gestion;
 
 import java.util.List;
@@ -47,7 +46,6 @@ public class TP3Main {
         System.out.println("\nTri par note decroissante :");
         AnalyseEtudiants.trierDecroissant(etudiants).forEach(e -> System.out.println(e.getNom() + " : " + e.getNote()));
         System.out.println("\nTop 3 des meilleurs etudiants :");
-
         List<Etudiant> top3 = AnalyseEtudiants.topTrois(etudiants);
 
         for (int i = 0; i < top3.size(); i++) {

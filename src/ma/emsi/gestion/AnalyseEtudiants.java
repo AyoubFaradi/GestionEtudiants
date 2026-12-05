@@ -10,9 +10,8 @@ import java.util.stream.Collectors;
 public class AnalyseEtudiants {
 
     // etape 1 : afficher les etudiants admis
-    public static void afficherAdmis(
-            List<Etudiant> etudiants,
-            RegleAdmission regle) {etudiants.stream().filter(regle::valider)
+    public static void afficherAdmis(List<Etudiant> etudiants, RegleAdmission regle) {
+        etudiants.stream().filter(regle::valider)
             .forEach(e -> System.out.println(e.getNom() + " : " + e.getNote()));
     }
 

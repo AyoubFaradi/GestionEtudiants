@@ -1,4 +1,3 @@
-
 package ma.emsi.gestion;
 
 import java.util.ArrayList;
@@ -15,6 +14,7 @@ public class TP2Main {
     }
 
     public static boolean verifier(Etudiant e, RegleAdmission regle) {
+
         return regle.valider(e);
     }
 

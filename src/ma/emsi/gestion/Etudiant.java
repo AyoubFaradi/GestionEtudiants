@@ -27,11 +27,14 @@ public class Etudiant extends Personne
         this.note = note;
     }
     @Override
-    public boolean estAdmis() {return note >= 10;}
+    public boolean estAdmis() {
+        return note >= 10;}
     @Override
-    public String role() {return "Etudiant";}
+    public String role() {
+        return "Etudiant";}
     @Override
-    public int compareTo(Etudiant autre) {return Integer.compare(this.id, autre.id);}
+    public int compareTo(Etudiant autre) {
+        return Integer.compare(this.id, autre.id);}
     @Override
     public boolean equals(Object obj) {
         if (this == obj) {return true;}
@@ -42,6 +45,7 @@ public class Etudiant extends Personne
     }
     @Override
     public int hashCode() {
+
         return Objects.hash(id);
     }
     @Override
